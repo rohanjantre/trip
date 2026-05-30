@@ -54,7 +54,7 @@ function Register() {
         try {
 
             const res = await API.post(
-                "/auth/register",
+                "/api/auth/register",
                 formData
             );
 
